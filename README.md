@@ -15,6 +15,6 @@ Renovate を入れた全リポジトリで共通に使う設定(プリセット)
 - `minimumReleaseAge: "3 days"`: 公開から3日未満のバージョンは提案しない(取り下げやサプライチェーン攻撃を避けるため。pnpm の minimumReleaseAge の既定1日より長い)
 - patch・minor の更新と `lockFileMaintenance`(毎月1日にロックファイルを作り直す)は、CI が通れば自動でマージする。major は手でマージする
 
-このリポジトリは非公開なので、Renovate の GitHub App をこのリポジトリにも入れておく必要がある(入っていないと各リポジトリで設定エラーになる)。
+Renovate(Mend のホスト版)は処理中のリポジトリ以外の非公開リポジトリを読めないので、このリポジトリは公開にしている。
 
 以前は Mend の Inherited config(`org-inherited-config.json`)を使っていたが、個人アカウントでは読み込まれていなかったので、プリセットに切り替えた。
